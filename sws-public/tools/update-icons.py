@@ -30,7 +30,7 @@ PAGES = {
     "ntfy-reminders": "ntfy-reminders/standalone/ntfy-client-demo.html",
 }
 # apps that are only a link to a GitHub repo
-NO_PAGE = {"motd-stats", "debian-harden", "powershell-automate"}
+NO_PAGE = {"motd-stats", "debian-harden", "powershell-automate", "daily-brief"}
 
 
 def b64(raw):
